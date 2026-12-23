@@ -1,0 +1,182 @@
+[
+  {
+    "ts_ms": 946857600000,
+    "open": 100,
+    "high": 100.5,
+    "low": 99.5,
+    "close": 100,
+    "volume": 10,
+    "turnover": 1000
+  },
+  {
+    "ts_ms": 946857900000,
+    "open": 100,
+    "high": 101.5,
+    "low": 99.5,
+    "close": 101,
+    "volume": 11,
+    "turnover": 1111
+  },
+  {
+    "ts_ms": 946858200000,
+    "open": 101,
+    "high": 102.5,
+    "low": 100.5,
+    "close": 102,
+    "volume": 12,
+    "turnover": 1224
+  },
+  {
+    "ts_ms": 946858500000,
+    "open": 102,
+    "high": 103.5,
+    "low": 101.5,
+    "close": 103,
+    "volume": 13,
+    "turnover": 1339
+  },
+  {
+    "ts_ms": 946858800000,
+    "open": 103,
+    "high": 104.5,
+    "low": 102.5,
+    "close": 104,
+    "volume": 14,
+    "turnover": 1456
+  },
+  {
+    "ts_ms": 946859100000,
+    "open": 104,
+    "high": 105.5,
+    "low": 103.5,
+    "close": 105,
+    "volume": 15,
+    "turnover": 1575
+  },
+  {
+    "ts_ms": 946859400000,
+    "open": 105,
+    "high": 106.5,
+    "low": 104.5,
+    "close": 106,
+    "volume": 16,
+    "turnover": 1696
+  },
+  {
+    "ts_ms": 946859700000,
+    "open": 106,
+    "high": 107.5,
+    "low": 105.5,
+    "close": 107,
+    "volume": 17,
+    "turnover": 1819
+  },
+  {
+    "ts_ms": 946860000000,
+    "open": 107,
+    "high": 108.5,
+    "low": 106.5,
+    "close": 108,
+    "volume": 18,
+    "turnover": 1944
+  },
+  {
+    "ts_ms": 946860300000,
+    "open": 108,
+    "high": 109.5,
+    "low": 107.5,
+    "close": 109,
+    "volume": 19,
+    "turnover": 2071
+  },
+  {
+    "ts_ms": 946860600000,
+    "open": 109,
+    "high": 110.5,
+    "low": 108.5,
+    "close": 110,
+    "volume": 20,
+    "turnover": 2200
+  },
+  {
+    "ts_ms": 946860900000,
+    "open": 110,
+    "high": 111.5,
+    "low": 109.5,
+    "close": 111,
+    "volume": 21,
+    "turnover": 2331
+  },
+  {
+    "ts_ms": 946861200000,
+    "open": 111,
+    "high": 112.5,
+    "low": 110.5,
+    "close": 112,
+    "volume": 22,
+    "turnover": 2464
+  },
+  {
+    "ts_ms": 946861500000,
+    "open": 112,
+    "high": 113.5,
+    "low": 111.5,
+    "close": 113,
+    "volume": 23,
+    "turnover": 2599
+  },
+  {
+    "ts_ms": 946861800000,
+    "open": 113,
+    "high": 114.5,
+    "low": 112.5,
+    "close": 114,
+    "volume": 24,
+    "turnover": 2736
+  },
+  {
+    "ts_ms": 946862100000,
+    "open": 114,
+    "high": 115.5,
+    "low": 113.5,
+    "close": 115,
+    "volume": 25,
+    "turnover": 2875
+  },
+  {
+    "ts_ms": 946862400000,
+    "open": 115,
+    "high": 116.5,
+    "low": 114.5,
+    "close": 116,
+    "volume": 26,
+    "turnover": 3016
+  },
+  {
+    "ts_ms": 946862700000,
+    "open": 116,
+    "high": 117.5,
+    "low": 115.5,
+    "close": 117,
+    "volume": 27,
+    "turnover": 3159
+  },
+  {
+    "ts_ms": 946863000000,
+    "open": 117,
+    "high": 118.5,
+    "low": 116.5,
+    "close": 118,
+    "volume": 28,
+    "turnover": 3304
+  },
+  {
+    "ts_ms": 946863300000,
+    "open": 118,
+    "high": 119.5,
+    "low": 117.5,
+    "close": 119,
+    "volume": 29,
+    "turnover": 3451
+  }
+]

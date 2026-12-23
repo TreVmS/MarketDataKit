@@ -1,0 +1,60 @@
+[package]
+name = "marketdatakit"
+version = "1.0.0"
+edition = "2021"
+default-run = "marketdatakit"
+license = "MIT"
+description = "Offline market microstructure replay and reproducible market-data analytics."
+publish = false
+
+[dependencies]
+chrono = { version = "=0.4.45", default-features = false, features = ["std", "serde"] }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.151"
+
+[features]
+default = []
+fixture-http = ["postgres", "dep:axum", "tokio/net", "tokio/signal"]
+postgres = ["dep:anyhow", "dep:sqlx", "dep:tokio", "dep:tracing"]
+
+[dependencies.axum]
+version = "=0.8.9"
+default-features = false
+features = ["http1", "json", "query", "tokio"]
+optional = true
+
+[dependencies.anyhow]
+version = "1"
+optional = true
+
+[dependencies.sqlx]
+version = "=0.8.6"
+default-features = false
+features = ["postgres", "runtime-tokio", "chrono", "json"]
+optional = true
+
+[dependencies.tokio]
+version = "1"
+features = ["rt", "macros"]
+optional = true
+
+[dependencies.tracing]
+version = "0.1"
+optional = true
+
+[profile.release]
+strip = true
+
+[[bin]]
+name = "marketdatakit"
+path = "src/main.rs"
+
+[[bin]]
+name = "pg_pipeline"
+path = "src/bin/pg_pipeline.rs"
+required-features = ["postgres"]
+
+[[bin]]
+name = "fixture_api"
+path = "src/bin/fixture_api.rs"
+required-features = ["fixture-http"]
